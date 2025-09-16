@@ -1,0 +1,31 @@
+:root {
+    --primary: #6366f1;
+    --secondary: #8b5cf6;
+    --dark: #1f2937;
+    --light: #f9fafb;
+    --text: #1f2937;
+    --bg: #f9fafb;
+    --card-bg: #ffffff;
+    --border: #e5e7eb;
+    --input-bg: #ffffff;
+    --input-text: #1f2937;
+    --button-text: #ffffff;
+    --button-bg: #ffffff;
+    --button-hover: #8b5cf6;
+}
+
+.dark-theme {
+    --primary: #818cf8;
+    --secondary: #a78bfa;
+    --dark: #111827;
+    --light: #1f2937;
+    --text: #f9fafb;
+    --bg: #111827;
+    --card-bg: #1f2937;
+    --border: #374151;
+    --input-bg: #374151;
+    --input-text: #f9fafb;
+    --button-text: #ffffff;
+    --button-bg: #ffffff;
+    --button-hover: #a78bfa;
+}
